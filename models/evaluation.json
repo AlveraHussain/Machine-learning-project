@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2026-12-29T14:07:59+00:00",
+  "mode": "full",
+  "seed": 42,
+  "threshold": 0.5,
+  "train_rows": 3415,
+  "test_rows": 854,
+  "sklearn_version": "1.9.1",
+  "baseline_accuracy": 0.6217798594847775,
+  "accuracy": 0.914519906323185,
+  "precision": 0.9209558823529411,
+  "recall": 0.943502824858757,
+  "f1": 0.932093023255814,
+  "cv_accuracy_mean": 0.9142020497803806,
+  "confusion": [
+    [
+      280,
+      43
+    ],
+    [
+      30,
+      501
+    ]
+  ]
+}
